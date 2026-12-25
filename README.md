@@ -244,9 +244,12 @@ These safeguards are prototype defenses, not a production security guarantee. Fu
 </p>
 
 ## Certificates
-
-- [User 1 certificate](ADD_USER_1_CERTIFICATE_URL)
-- [User 2 certificate](ADD_USER_2_CERTIFICATE_URL)
+Certificates earned by the project contributors:
+| Contributor | Certificate |
+| --- | --- |
+| Md Tahsin Azad Shaikat | [View certificate](https://lablab.build/u/@md_tahsin_azad_shaikat399/ai-hackathons/agent-stack-48-ai-agents-hackathon/certificate) |
+| Jannat Al Gim | [View certificate](https://lablab.build/u/@jannat_al_gim89/ai-hackathons/agent-stack-48-ai-agents-hackathon/certificate) |
+<!-- Replace the contributor labels and placeholder URLs before sharing this README with recruiters. -->
 
 ## License
 
