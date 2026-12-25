@@ -18,7 +18,7 @@ approving changes.
 
 ## Contents
 
-- [Certificates](#certificates)
+- [Certificates & Recognition](#certificates--recognition)
 - [Features](#features)
 - [How it works](#how-it-works)
 - [Technology](#technology)
@@ -29,6 +29,15 @@ approving changes.
 - [Tests and checks](#tests-and-checks)
 - [Security and limitations](#security-and-limitations)
 - [License](#license)
+
+## Certificates & Recognition
+
+Certificates earned by project contributors at the Agent Stack 48 AI Agents Hackathon:
+
+| Contributor | Achievement | Certificate |
+| --- | --- | --- |
+| Md Tahsin Azad Shaikat | Agent Stack 48 AI Agents Hackathon | [View certificate](https://lablab.build/u/@md_tahsin_azad_shaikat399/ai-hackathons/agent-stack-48-ai-agents-hackathon/certificate) |
+| Jannat Al Gim | Agent Stack 48 AI Agents Hackathon | [View certificate](https://lablab.build/u/@jannat_al_gim89/ai-hackathons/agent-stack-48-ai-agents-hackathon/certificate) |
 
 ## How it works
 
@@ -242,14 +251,6 @@ These safeguards are prototype defenses, not a production security guarantee. Fu
 <p align="center">
   <img src="frontend/public/tasync.png" alt="TASync team logo" width="220">
 </p>
-
-## Certificates
-Certificates earned by the project contributors:
-| Contributor | Certificate |
-| --- | --- |
-| Md Tahsin Azad Shaikat | [View certificate](https://lablab.build/u/@md_tahsin_azad_shaikat399/ai-hackathons/agent-stack-48-ai-agents-hackathon/certificate) |
-| Jannat Al Gim | [View certificate](https://lablab.build/u/@jannat_al_gim89/ai-hackathons/agent-stack-48-ai-agents-hackathon/certificate) |
-<!-- Replace the contributor labels and placeholder URLs before sharing this README with recruiters. -->
 
 ## License
 
