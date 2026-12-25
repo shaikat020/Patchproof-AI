@@ -18,6 +18,7 @@ approving changes.
 
 ## Contents
 
+- [Certificates](#certificates)
 - [Features](#features)
 - [How it works](#how-it-works)
 - [Technology](#technology)
@@ -241,6 +242,11 @@ These safeguards are prototype defenses, not a production security guarantee. Fu
 <p align="center">
   <img src="frontend/public/tasync.png" alt="TASync team logo" width="220">
 </p>
+
+## Certificates
+
+- [User 1 certificate](ADD_USER_1_CERTIFICATE_URL)
+- [User 2 certificate](ADD_USER_2_CERTIFICATE_URL)
 
 ## License
 
